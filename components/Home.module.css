@@ -1,0 +1,35 @@
+.homeButton {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 4px 6px;
+  background: transparent;
+  color: #111;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 36px;
+  font-weight: 400;
+  font-family: Arial, Helvetica, sans-serif;
+  transform: translate(-2%, -50%) scale(1);
+  transition: transform 160ms ease, background-color 160ms ease;
+  z-index: 30;
+}
+
+.homeLabel {
+  line-height: 1.1;
+}
+
+.homeIconRight {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  object-fit: contain;
+  margin-left: 0;
+}
+
+.homeButton:focus,
+.homeButton:hover {
+  background: rgba(255, 255, 255, 0.02);
+  transform: translate(-2%, -50%) scale(1.06);
+}

@@ -1,0 +1,41 @@
+.topRow {
+  position: absolute;
+  width: 100%;
+  top: 2%;
+  right: 2%;
+  z-index: 40;
+}
+
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  z-index: 40;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.navBtn img {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+.prev {
+  left: 40px;
+}
+
+.next {
+  right: 40px;
+}
+
+.visuallyHidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
